@@ -23,7 +23,7 @@ window.DIRETORIAS = {
   ],
   2024: [
     { cargo: "Presidência", nome: "Ana Vitória", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/joão-guilherme-lima-cavalcante/" },
-    { cargo: "Vice-Presidência", nome: "Joeliton", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg" },
+    { cargo: "Vice-Presidência", nome: "Joeliton de Sousa", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg" },
     { cargo: "Diretoria de Projetos", nome: "Carlos Daniel", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/gabriel-ferreira-da-silva-8431492b5/" },
     { cargo: "Diretoria Adm-Fin", nome: "João Abrahim", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg" },
     { cargo: "Diretoria de Pessoas", nome: "Lucas Zen", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/mateus-barreto-39b57833b/" },
@@ -34,16 +34,16 @@ window.DIRETORIAS = {
     { cargo: "Vice-Presidência", nome: "Jorge Figueira", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg" },
     { cargo: "Diretoria de Projetos", nome: "Renato Santos", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/gabriel-ferreira-da-silva-8431492b5/" },
     { cargo: "Diretoria Adm-Fin", nome: "Lucas Michel", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg" },
-    { cargo: "Diretoria de Pessoas", nome: "Mateus Girão", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/mateus-barreto-39b57833b/" },
+    { cargo: "Diretoria de Pessoas", nome: "-----", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/mateus-barreto-39b57833b/" },
     { cargo: "Diretoria de Comunicação", nome: "Joeliton de Sousa", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/matheusfernandesss/" }
   ],
   2022: [
     { cargo: "Presidência", nome: "Daniel Nunes", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/joão-guilherme-lima-cavalcante/" },
-    { cargo: "Vice-Presidência", nome: "Ana Lima", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg" },
-    { cargo: "Diretoria de Projetos", nome: "Gabriel Ferreira", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/gabriel-ferreira-da-silva-8431492b5/" },
-    { cargo: "Diretoria Adm-Fin", nome: "Ana Lima", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg" },
+    { cargo: "Vice-Presidência", nome: "-----", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg" },
+    { cargo: "Diretoria de Projetos", nome: "João Gabriel", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/gabriel-ferreira-da-silva-8431492b5/" },
+    { cargo: "Diretoria Adm-Fin", nome: "Lucas Rios", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg" },
     { cargo: "Diretoria de Pessoas", nome: "Mateus Girão", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/mateus-barreto-39b57833b/" },
-    { cargo: "Diretoria de Comunicação", nome: "Matheus Fernandes", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/matheusfernandesss/" }
+    { cargo: "Diretoria de Comunicação", nome: "Jorge Figueira", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/matheusfernandesss/" }
   ],
   2021: [
     { cargo: "Presidência", nome: "Igor Costa", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/joão-guilherme-lima-cavalcante/" },

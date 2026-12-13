@@ -70,11 +70,11 @@ window.DIRETORIAS = {
     { cargo: "Diretoria de Comunicação", nome: "Catarina Costa", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/matheusfernandesss/" }
   ],
   2018: [
-    { cargo: "Presidência", nome: "João Guilherme", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/joão-guilherme-lima-cavalcante/" },
-    { cargo: "Vice-Presidência", nome: "Ana Lima", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg" },
-    { cargo: "Diretoria de Projetos", nome: "Gabriel Ferreira", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/gabriel-ferreira-da-silva-8431492b5/" },
-    { cargo: "Diretoria Adm-Fin", nome: "Ana Lima", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg" },
-    { cargo: "Diretoria de Pessoas", nome: "Mateus Girão", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/mateus-barreto-39b57833b/" },
-    { cargo: "Diretoria de Comunicação", nome: "Matheus Fernandes", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/matheusfernandesss/" }
+    { cargo: "Presidência", nome: "-----", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Vice-Presidência", nome: "-----", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Projetos", nome: "-----", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria Adm-Fin", nome: "-----", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Pessoas", nome: "-----", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Comunicação", nome: "-----", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" }
   ]
 };

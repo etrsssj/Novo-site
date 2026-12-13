@@ -56,8 +56,8 @@ window.DIRETORIAS = {
   2020: [
     { cargo: "Presidência", nome: "Samuel Martins", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/joão-guilherme-lima-cavalcante/" },
     { cargo: "Vice-Presidência", nome: "Carlos Eduardo", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg" },
-    { cargo: "Diretoria de Projetos", nome: "Gabriel Ferreira", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/gabriel-ferreira-da-silva-8431492b5/" },
-    { cargo: "Diretoria Adm-Fin", nome: "Erik Nogueira", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg" },
+    { cargo: "Diretoria de Projetos", nome: "Erik Nogueira", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/gabriel-ferreira-da-silva-8431492b5/" },
+    { cargo: "Diretoria Adm-Fin", nome: "Igor Costa", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg" },
     { cargo: "Diretoria de Pessoas", nome: "Daniel Nunes", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/mateus-barreto-39b57833b/" },
     { cargo: "Diretoria de Comunicação", nome: "Luana Gabriela", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/matheusfernandesss/" }
   ],

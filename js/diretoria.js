@@ -42,7 +42,7 @@ window.DIRETORIAS = {
     { cargo: "Vice-Presidência", nome: "-----", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg" },
     { cargo: "Diretoria de Projetos", nome: "João Gabriel", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/gabriel-ferreira-da-silva-8431492b5/" },
     { cargo: "Diretoria Adm-Fin", nome: "Lucas Rios", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg" },
-    { cargo: "Diretoria de Pessoas", nome: "Mateus Girão", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/mateus-barreto-39b57833b/" },
+    { cargo: "Diretoria de Pessoas", nome: "-----", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/mateus-barreto-39b57833b/" },
     { cargo: "Diretoria de Comunicação", nome: "Jorge Figueira", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/in/matheusfernandesss/" }
   ],
   2021: [

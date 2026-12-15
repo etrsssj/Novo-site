@@ -24,21 +24,21 @@ window.DIRETORIAS = {
   2024: [
     { cargo: "Presidência", nome: "Ana Vitória", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "2024 Ana Vitoria.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Vice-Presidência", nome: "Joeliton de Sousa", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Projetos", nome: "Carlos Daniel", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Projetos", nome: "Carlos Daniel", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "2024 Carlos Daniel.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria Adm-Fin", nome: "João Abrahim", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Pessoas", nome: "Lucas Zen", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Pessoas", nome: "Lucas Zen", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "2024 Lucas Zen.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria de Comunicação", nome: "-----", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" }
   ],
   2023: [
     { cargo: "Presidência", nome: "Railson Silva", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "2023 Railson.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Vice-Presidência", nome: "Jorge Figueira", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "2023 Jorge.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria de Projetos", nome: "Renato Santos", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "2023 Renato.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria Adm-Fin", nome: "Lucas Michel", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria Adm-Fin", nome: "Lucas Michel", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "2023 Lucas Michel.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria de Pessoas", nome: "-----", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria de Comunicação", nome: "Joeliton de Sousa", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" }
   ],
   2022: [
-    { cargo: "Presidência", nome: "Daniel Nunes", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Presidência", nome: "Daniel Nunes", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "2022 Daniel Nunes.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Vice-Presidência", nome: "-----", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria de Projetos", nome: "João Gabriel", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria Adm-Fin", nome: "Lucas Rios", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
@@ -54,12 +54,12 @@ window.DIRETORIAS = {
     { cargo: "Diretoria de Comunicação", nome: "Gustavo Luyk", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "2021 gustavo luyk.png", linkedin: "https://www.linkedin.com/" }
   ],
   2020: [
-    { cargo: "Presidência", nome: "Samuel Martins", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Vice-Presidência", nome: "Carlos Eduardo", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Projetos", nome: "Erik Nogueira", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria Adm-Fin", nome: "Igor Costa", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Pessoas", nome: "Daniel Nunes", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Comunicação", nome: "Luana Gabriela", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" }
+    { cargo: "Presidência", nome: "Samuel Martins", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "2020 Samuel Martins.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Vice-Presidência", nome: "Carlos Eduardo", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "2020 Carlos Eduardo.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Projetos", nome: "Erik Nogueira", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "2020 Erik Nogueira.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria Adm-Fin", nome: "Igor Costa", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "2021 igor costa.png", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Pessoas", nome: "Daniel Nunes", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "2022 Daniel Nunes.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Comunicação", nome: "Luana Gabriela", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "2020 Luana Gabriela.jpg", linkedin: "https://www.linkedin.com/" }
   ],
   2019: [
     { cargo: "Presidência", nome: "João Henrique", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "2019 JoaoHenrique.png", linkedin: "https://www.linkedin.com/" },

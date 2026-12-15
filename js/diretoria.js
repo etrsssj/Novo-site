@@ -43,7 +43,7 @@ window.DIRETORIAS = {
     { cargo: "Diretoria de Projetos", nome: "João Gabriel", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria Adm-Fin", nome: "Lucas Rios", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria de Pessoas", nome: "-----", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Comunicação", nome: "Jorge Figueira", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" }
+    { cargo: "Diretoria de Comunicação", nome: "Jorge Figueira", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "2023 Jorge.jpg", linkedin: "https://www.linkedin.com/" }
   ],
   2021: [
     { cargo: "Presidência", nome: "Igor Costa", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "2021 igor costa.png", linkedin: "https://www.linkedin.com/" },

@@ -46,12 +46,12 @@ window.DIRETORIAS = {
     { cargo: "Diretoria de Comunicação", nome: "Jorge Figueira", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" }
   ],
   2021: [
-    { cargo: "Presidência", nome: "Igor Costa", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Vice-Presidência", nome: "Raérica Santos", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Projetos", nome: "Gabrielle Aquino", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria Adm-Fin", nome: "Letícia Vieira", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Pessoas", nome: "Kathiely de Paula", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Comunicação", nome: "Gustavo Luyk", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" }
+    { cargo: "Presidência", nome: "Igor Costa", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "2021 igor costa.png", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Vice-Presidência", nome: "Raérica Santos", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "2021 raérica santos.png", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Projetos", nome: "Gabrielle Aquino", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "2021 Gabrielle Aquino.png", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria Adm-Fin", nome: "Letícia Vieira", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "2021 Leticia Vieira.png", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Pessoas", nome: "Kathiely de Paula", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "2021 Kathiely de Paula.png", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Comunicação", nome: "Gustavo Luyk", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "2021 gustavo luyk.png", linkedin: "https://www.linkedin.com/" }
   ],
   2020: [
     { cargo: "Presidência", nome: "Samuel Martins", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },

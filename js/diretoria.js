@@ -70,11 +70,11 @@ window.DIRETORIAS = {
     { cargo: "Diretoria de Comunicação", nome: "Catarina Costa", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "2019 CATARINA COSTA.png", linkedin: "https://www.linkedin.com/" }
   ],
   2018: [
-    { cargo: "Presidência", nome: "-----", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Vice-Presidência", nome: "-----", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Projetos", nome: "-----", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria Adm-Fin", nome: "-----", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Presidência", nome: "Jaine Pinho", desc: "Lidera com propósito e visão estratégica, conectando pessoas e oportunidades.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Vice-Presidência", nome: "José Vinicius", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Projetos", nome: "Vandrielison Batista", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria Adm-Fin", nome: "Patrick Barbosa", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria de Pessoas", nome: "-----", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Comunicação", nome: "-----", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "semfoto.jpg", linkedin: "https://www.linkedin.com/" }
+    { cargo: "Diretoria de Comunicação", nome: "João Henrique", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "2019 JoaoHenrique.png", linkedin: "https://www.linkedin.com/" }
   ]
 };

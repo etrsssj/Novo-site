@@ -13,7 +13,7 @@ window.EVENTOS = {
     { evento: "Nortear", legenda: "", fotos: ["semfoto.jpg"] },
     { evento: "EPAEJ", legenda: "", fotos: ["semfoto.jpg"] },
     { evento: "EDL", legenda: "", fotos: ["semfoto.jpg"] },
-    { evento: "ENEJ", legenda: "", fotos: ["ENEJ1.jpg", "ENEJ2.jpg", "ENEJ3.jpg", "ENEJ4.jpg", "ENEJ5.jpg", "ENEJ6.jpg", "ENEJ7.jpg"] }
+    { evento: "ENEJ", legenda: "", fotos: ["2026/ENEJ1.jpg", "2026/ENEJ2.jpg", "2026/ENEJ3.jpg", "2026/ENEJ4.jpg", "2026/ENEJ5.jpg", "2026/ENEJ6.jpg", "2026/ENEJ7.jpg"] }
   ],
   2025: [
     { evento: "Nortear", legenda: "", fotos: ["semfoto.jpg"] },

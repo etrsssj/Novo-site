@@ -18,7 +18,7 @@ window.DIRETORIAS = {
     { cargo: "Vice-Presidência", nome: "Miquéias de Jesus Silva", desc: "Garante a eficiência da gestão e a evolução contínua da E3J.", foto: "2025 Miqueias.png", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria de Projetos", nome: "Isaac Barros Silva", desc: "Transforma ideias em soluções de engenharia que geram impacto", foto: "2025 Isaac.png", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria Adm-Fin", nome: "João Victor", desc: "Cuida dos recursos com responsabilidade para sustentar nossos sonhos.", foto: "2025 Victor.png", linkedin: "https://www.linkedin.com/" },
-    { cargo: "Diretoria de Pessoas", nome: "Ana Luíza Varela Cremontti", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "2025 Ana.png", linkedin: "https://www.linkedin.com/" },
+    { cargo: "Diretoria de Pessoas", nome: "Ana Luíza Varela Cremontti", desc: "Desenvolve pessoas e constrói um ambiente de aprendizado e pertencimento.", foto: "2025 Ana.jpeg", linkedin: "https://www.linkedin.com/" },
     { cargo: "Diretoria de Comunicação", nome: "Rodrigo Hilbert Moreira Santos", desc: "Comunica quem somos e fortalece nossa marca todos os dias.", foto: "2025 Rodrigo.png", linkedin: "https://www.linkedin.com/" }
   ],
   2024: [
